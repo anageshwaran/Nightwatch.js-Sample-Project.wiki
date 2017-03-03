@@ -1,4 +1,4 @@
-Step-by-Step Tutorial install nightwatch
+**Step-by-Step Tutorial install nightwatch**
 
 Step1: Download Nodejs from https://nodejs.org/en/  
 
@@ -22,11 +22,11 @@ Step6:  Configuration
 Once you've installed nightwatch, you will need to create a configuration file.
 Some Nightwatch tutorials use a nightwatch.json file; this is good for the most basic cases but if you want to use variables in your configuration we recommend using a .js file; specifically called nightwatch.conf.js. Save this file to your project directory.
 
-Procedure to Install Cucumber.js
+**Procedure to Install Cucumber.js**
 Step1: 
 $ npm install --save-dev cucumber
 
-Global installation
+**Global installation**
 you can also install cucumber globally
 $ npm install -g cucumber
 
@@ -38,7 +38,7 @@ $ npm install --save-dev nightwatch-cucumber
 Step3: To run your tests in Phantom
 npm install phantom.js-prebuilt
 
-Different ways to execute the test
+**Different ways to execute the test**
 
 To execute all tests under tests folder, cd  to project directory, 
 To run all tests(nightwatch installed globally): 
@@ -58,7 +58,7 @@ To run test in chrome environment. Replace chrome with other browser name based 
 
 $node nightwatch  --env chrome
 
-Procedure to get Cucumber-HTML-Report
+**Procedure to get Cucumber-HTML-Report**
 
 Step1: cd to your project
 Step2: npm install -g cucumber-html-report
@@ -84,7 +84,7 @@ screenshots:  './screenshots',               // Path to the directory of screens
 
 Step4: Once test executed, a report.html file created in report folder and on double clicking the same, opens a report in html 
 
-Procedure to get Nightwatch html report
+**Procedure to get Nightwatch html report**
 
 When you run your scripts via nightwatch, it generate reports ending with .xml files kept under reports folder .  after this step,
 run command as 
@@ -93,7 +93,7 @@ nightwatch-html-reporter -d
 
 nightwatch-html-reporter works directly only if you have had installed the package globally.
 
-Some of common commands methods for performing various operations on the page 
+**Some of common commands methods for performing various operations on the page **
 
 *setValue() *- Can be used to set the value of a form element or to send a sequence of key strokes to an element
 
